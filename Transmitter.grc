@@ -37,7 +37,7 @@ blocks:
   id: variable
   parameters:
     comment: ''
-    value: 950e6
+    value: 915e6
   states:
     bus_sink: false
     bus_source: false
@@ -142,7 +142,7 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [728, 224.0]
+    coordinate: [624, 224.0]
     rotation: 0
     state: enabled
 - name: blocks_stream_to_tagged_stream_0
@@ -161,7 +161,7 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [248, 216.0]
+    coordinate: [200, 216.0]
     rotation: 0
     state: enabled
 - name: digital_burst_shaper_xx_0
@@ -182,7 +182,7 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [896, 192.0]
+    coordinate: [776, 192.0]
     rotation: 0
     state: enabled
 - name: digital_ofdm_tx_0
@@ -210,7 +210,7 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [496, 148.0]
+    coordinate: [408, 148.0]
     rotation: 0
     state: enabled
 - name: qtgui_waterfall_sink_x_0
@@ -271,7 +271,7 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [1168, 280.0]
+    coordinate: [1064, 272.0]
     rotation: 0
     state: enabled
 - name: uhd_usrp_sink_0
@@ -548,7 +548,7 @@ blocks:
     bus_sink: false
     bus_source: false
     bus_structure: null
-    coordinate: [1168, 108.0]
+    coordinate: [1064, 108.0]
     rotation: 0
     state: enabled
 
