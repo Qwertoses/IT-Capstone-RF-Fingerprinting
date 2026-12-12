@@ -156,7 +156,7 @@ blocks:
     center_freq: center_freq
     comment: ''
     description: f"TX:{tx_id} RX:{rx_id} Dist:{dist_ft}ft Day:{day_id} Run:{run_id}"
-    filename: f"TX_{tx_id}_RX_{rx_id}_fc_{int(center_freq/1e6)}M_dist_{dist_ft}ft_day_{day_id}_run_{run_id}"
+    filename: f"TX_{tx_id}_RX_{rx_id}_cf_{int(center_freq/1e6)}M_dist_{dist_ft}ft_day_{day_id}_run_{run_id}"
     hw_info: USRP B210
     sample_rate: samp_rate
     type: complex float (fc32_le)
